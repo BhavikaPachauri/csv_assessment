@@ -1,0 +1,19 @@
+{"env": "local", "event": "app.startup", "level": "info", "timestamp": "2026-05-20T17:07:23.688307Z"}
+{"event": "app.shutdown", "level": "info", "timestamp": "2026-05-20T17:11:35.868769Z"}
+{"env": "local", "event": "app.startup", "level": "info", "timestamp": "2026-05-20T17:11:37.238602Z"}
+{"event": "app.shutdown", "level": "info", "timestamp": "2026-05-20T17:16:36.193255Z"}
+{"env": "local", "event": "app.startup", "level": "info", "timestamp": "2026-05-20T17:16:37.240194Z"}
+{"env": "local", "event": "app.startup", "level": "info", "timestamp": "2026-05-20T17:16:38.225632Z"}
+{"event": "app.shutdown", "level": "info", "timestamp": "2026-05-20T17:17:22.796008Z"}
+{"env": "local", "event": "app.startup", "level": "info", "timestamp": "2026-05-20T17:17:23.945968Z"}
+{"event": "app.shutdown", "level": "info", "timestamp": "2026-05-20T17:20:24.961129Z"}
+{"env": "local", "event": "app.startup", "level": "info", "timestamp": "2026-05-20T17:20:26.007445Z"}
+{"env": "local", "event": "app.startup", "level": "info", "timestamp": "2026-05-20T17:20:27.027681Z"}
+{"event": "app.shutdown", "level": "info", "timestamp": "2026-05-20T17:25:26.360204Z"}
+{"env": "local", "event": "app.startup", "level": "info", "timestamp": "2026-05-20T17:25:27.576476Z"}
+{"env": "local", "event": "app.startup", "level": "info", "timestamp": "2026-05-20T17:25:28.598398Z"}
+{"event": "app.shutdown", "level": "info", "timestamp": "2026-05-20T17:30:27.912667Z"}
+{"env": "local", "event": "app.startup", "level": "info", "timestamp": "2026-05-20T17:30:28.930415Z"}
+{"event": "app.shutdown", "level": "info", "timestamp": "2026-05-20T17:45:00.677600Z"}
+{"env": "local", "event": "app.startup", "level": "info", "timestamp": "2026-05-20T17:45:01.935728Z"}
+{"event": "app.shutdown", "level": "info", "timestamp": "2026-05-20T17:49:51.777439Z"}

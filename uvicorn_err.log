@@ -1,0 +1,172 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\pacha\\Desktop\\csv_assessment']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [31984] using WatchFiles
+INFO:     Started server process [6620]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app\api\routes\uploads.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [6620]
+INFO:     Started server process [30860]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app\engines\ai\client.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [30860]
+WARNING:  WatchFiles detected changes in 'app\engines\ai\client.py'. Reloading...
+INFO:     Started server process [24748]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 700, in lifespan
+    await receive()
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+INFO:     Started server process [13208]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app\engines\ai\client.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13208]
+INFO:     Started server process [22016]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app\core\config.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [22016]
+WARNING:  WatchFiles detected changes in 'app\core\config.py', 'scripts\e2e_test.py'. Reloading...
+INFO:     Started server process [9076]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 700, in lifespan
+    await receive()
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+INFO:     Started server process [27788]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'scripts\replay_job.py', 'app\core\retry.py', 'app\services\__init__.py', 'app\workers\__init__.py', 'app\engines\heuristics\uuid_resolver.py', 'app\domain\ir.py', 'app\domain\enums.py', 'app\api\__init__.py', 'app\engines\validator\schema_validator.py', 'app\db\models\upload.py', 'app\main.py', 'app\engines\extractor\registry.py', 'scripts\setup_db.py', 'app\engines\ocr\decision.py', 'app\storage\base.py', 'app\__init__.py', 'app\engines\ai\parser.py', 'app\repositories\__init__.py', 'tests\conftest.py', 'app\engines\segmenter\__init__.py', 'app\db\session.py', 'app\engines\extractor\xlsx_extractor.py', 'app\repositories\ir_repository.py', 'app\domain\__init__.py', 'app\api\deps.py', 'app\engines\ai\client.py', 'app\storage\__init__.py', 'app\core\errors.py', 'tests\unit\test_segmenter.py', 'app\services\upload_service.py', 'app\engines\heuristics\__init__.py', 'app\engines\flattener\csv_writer.py', 'app\core\ids.py', 'app\services\ingestion_service.py', 'alembic\env.py', 'app\core\__init__.py', 'app\api\routes\__init__.py', 'app\db\models\job.py', 'app\repositories\job_repository.py', 'scripts\dev_run.py', 'app\engines\validator\__init__.py', 'app\engines\heuristics\branching_resolver.py', 'app\engines\flattener\__init__.py', 'app\engines\ai\__init__.py', 'app\engines\heuristics\option_repair.py', 'app\engines\ocr\__init__.py', 'app\engines\validator\report.py', 'alembic\versions\20240101_0000_initial_schema.py', 'app\db\base.py', 'app\core\logging.py', 'app\engines\__init__.py', 'app\db\models\assessment_ir.py', 'app\api\routes\jobs.py', 'app\repositories\upload_repository.py', 'app\api\routes\health.py', 'app\services\export_service.py', 'app\storage\local.py', 'app\api\routes\uploads.py', 'app\engines\validator\semantic_validator.py', 'tests\unit\__init__.py', 'app\engines\extractor\__init__.py', 'app\db\models\__init__.py', 'app\engines\mapper\ir_to_csv_rows.py', 'app\engines\ocr\base.py', 'tests\unit\test_validator.py', 'app\engines\extractor\pdf_extractor.py', 'app\engines\extractor\txt_extractor.py', 'tests\unit\test_mapper.py', 'scripts\e2e_test.py', 'app\engines\extractor\docx_extractor.py', 'app\domain\csv_schema.py', 'app\engines\mapper\__init__.py', 'app\engines\extractor\csv_extractor.py', 'app\engines\ai\schemas.py', 'app\engines\extractor\base.py', 'app\db\models\export.py', 'app\engines\ocr\tesseract.py', 'app\engines\segmenter\question_segmenter.py', 'app\workers\ingestion_worker.py', 'app\core\config.py', 'app\db\__init__.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [27788]
+WARNING:  WatchFiles detected changes in 'scripts\replay_job.py', 'app\core\retry.py', 'app\services\__init__.py', 'app\workers\__init__.py', 'app\engines\heuristics\uuid_resolver.py', 'app\domain\ir.py', 'app\domain\enums.py', 'app\api\__init__.py', 'app\engines\validator\schema_validator.py', 'app\db\models\upload.py', 'app\main.py', 'app\engines\extractor\registry.py', 'scripts\setup_db.py', 'app\engines\ocr\decision.py', 'app\storage\base.py', 'app\__init__.py', 'app\engines\ai\parser.py', 'app\repositories\__init__.py', 'tests\conftest.py', 'app\engines\segmenter\__init__.py', 'app\db\session.py', 'app\engines\extractor\xlsx_extractor.py', 'app\repositories\ir_repository.py', 'app\domain\__init__.py', 'app\api\deps.py', 'app\engines\ai\client.py', 'app\storage\__init__.py', 'app\core\errors.py', 'tests\unit\test_segmenter.py', 'app\services\upload_service.py', 'app\engines\heuristics\__init__.py', 'app\engines\flattener\csv_writer.py', 'app\core\ids.py', 'app\services\ingestion_service.py', 'alembic\env.py', 'app\core\__init__.py', 'app\api\routes\__init__.py', 'app\db\models\job.py', 'app\repositories\job_repository.py', 'scripts\dev_run.py', 'app\engines\validator\__init__.py', 'app\engines\heuristics\branching_resolver.py', 'app\engines\flattener\__init__.py', 'app\engines\ai\__init__.py', 'app\engines\heuristics\option_repair.py', 'app\engines\ocr\__init__.py', 'app\engines\validator\report.py', 'alembic\versions\20240101_0000_initial_schema.py', 'app\db\base.py', 'app\core\logging.py', 'app\engines\__init__.py', 'app\db\models\assessment_ir.py', 'app\api\routes\jobs.py', 'app\repositories\upload_repository.py', 'app\api\routes\health.py', 'app\services\export_service.py', 'app\storage\local.py', 'app\api\routes\uploads.py', 'app\engines\validator\semantic_validator.py', 'tests\unit\__init__.py', 'app\engines\extractor\__init__.py', 'app\db\models\__init__.py', 'app\engines\mapper\ir_to_csv_rows.py', 'app\engines\ocr\base.py', 'tests\unit\test_validator.py', 'app\engines\extractor\pdf_extractor.py', 'app\engines\extractor\txt_extractor.py', 'tests\unit\test_mapper.py', 'scripts\e2e_test.py', 'app\engines\extractor\docx_extractor.py', 'app\domain\csv_schema.py', 'app\engines\mapper\__init__.py', 'app\engines\extractor\csv_extractor.py', 'app\engines\ai\schemas.py', 'app\engines\extractor\base.py', 'app\db\models\export.py', 'app\engines\ocr\tesseract.py', 'app\engines\segmenter\question_segmenter.py', 'app\workers\ingestion_worker.py', 'app\core\config.py', 'app\db\__init__.py'. Reloading...
+INFO:     Started server process [17468]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\site-packages\starlette\routing.py", line 700, in lifespan
+    await receive()
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pacha\AppData\Local\Programs\Python\Python312\Lib\asyncio\queues.py", line 158, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+INFO:     Started server process [32212]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app\main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [32212]
+INFO:     Started server process [31144]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app\workers\ingestion_worker.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [31144]
+INFO:     Started server process [27796]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app\api\routes\uploads.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [27796]
